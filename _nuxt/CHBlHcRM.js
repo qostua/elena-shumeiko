@@ -1,0 +1,1 @@
+var e=`2026-12-10`;export{e as t};
